@@ -1,5 +1,5 @@
 {
-  "name": "TrendRadar v6 AI News and Trend Monitor",
+  "name": "TrendRadar AI News and Trend Monitor",
   "description": "Track trends on Chinese and global platforms with AI summaries and alerts.",
   "category": "Automation",
   "tags": [
@@ -567,5 +567,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "TrendRadar v6 AI News and Trend Monitor"
 }

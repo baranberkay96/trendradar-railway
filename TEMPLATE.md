@@ -1,10 +1,10 @@
-# TrendRadar v6 AI News and Trend Monitor — Railway template spec
+# TrendRadar AI News and Trend Monitor — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **TrendRadar v6 AI News and Trend Monitor** (`v6` = TrendRadar major version; upstream publishes git tags but no GitHub releases, the pinned tag is `v6.11.0`) |
+| Name | **TrendRadar AI News and Trend Monitor** (`v6` = TrendRadar major version; upstream publishes git tags but no GitHub releases, the pinned tag is `v6.11.0`) |
 | Description | Track trends on Chinese and global platforms with AI summaries and alerts. (74 chars) |
 | Category | Automation |
 | Tags | trendradar, news, trends, monitoring, rss, alerts, ai, mcp, newsnow |
